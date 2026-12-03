@@ -8,3 +8,11 @@ void Client::connect()
 		
 	}
 }
+
+void Client::input()
+{
+}
+
+void Client::run()
+{
+}

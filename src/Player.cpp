@@ -32,6 +32,7 @@ bool Player::removePiece(std::shared_ptr<Piece> delete_piece)
 		{
 			found = true;
 			break;
+			
 		}
 	}
 

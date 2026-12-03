@@ -5,6 +5,10 @@
 #include <iostream>
 #include <mutex>
 #include <memory>
+class Server
+{
+
+
 
 public:
 	void init();
@@ -18,6 +22,7 @@ private:
 	std::vector<std::unique_ptr<sf::TcpSocket>> connections;
 
 	std::unique_ptr<sf::TcpListener> listener;
-	
-	bool running = true
+
+	bool running = true;
 	std::mutex mutex;
+};

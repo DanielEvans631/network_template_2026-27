@@ -1,8 +1,8 @@
-#include "server.h"
+#include "Server.h"
 
-void Server::init() 
+void Server::init()
 {
-	if (listener == nullptr) 
+	if (listener == nullptr)
 	{
 		listener = std::make_unique<sf::TcpListener>();
 
@@ -22,10 +22,23 @@ void Server::run()
 		if (listener->accept(c_sock) != sf::Socket::Status::Done)
 		{
 			connections.pop_back();
-			std::cout << "Connection failed on server side"
+			std::cout << "Connection failed on server side";
 				continue;
 		}
 
 		std::cout << "Client connected @ " << c_sock.getRemotePort() << std::endl;
+
 	}
+}
+
+void Server::listen(sf::TcpSocket& c_socket)
+{
+}
+
+void Server::send(std::string buffer, sf::TcpSocket& c_socket)
+{
+}
+
+void Server::input()
+{
 }
