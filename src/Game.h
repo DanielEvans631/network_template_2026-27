@@ -31,5 +31,9 @@ class Game
 	sf::Font font{ "../Data/Fonts/OpenSans-Bold.ttf" };
 	sf::Text host_game{ font, "Host Game" };
 	sf::Text join_game{ font, "Join Game" };
+
+	GameState gamestate = MENU;
+	std::unique_ptr<Server> server;
+    std::unique_ptr<Client> client;
 };
 

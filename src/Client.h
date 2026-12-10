@@ -3,6 +3,8 @@
 #include <iostream>
 #include <atomic>
 #include <thread>
+
+
 class Client 
 {
 
@@ -12,6 +14,7 @@ public:
 	void connect();
 	void input();
 	void run();
+
 	
 
 	std::atomic<bool> running = false;
@@ -19,4 +22,5 @@ public:
 
 private:
 	std::unique_ptr<sf::TcpSocket> socket;
+	
 };
